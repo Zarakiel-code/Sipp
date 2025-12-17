@@ -4,7 +4,7 @@ from django.utils import timezone
 
 
 class Cliente(models.Model):
-    """Modelo para almacenar la información de los clientes"""
+    """Modelo para alacenar la información de los clientes"""
     nombre = models.CharField(max_length=200, verbose_name="Nombre del cliente")
     encargado = models.CharField(max_length=200, verbose_name="Persona encargada")
     presupuesto = models.DecimalField(
